@@ -1,0 +1,30 @@
+<%- include('partials/header.ejs') %>
+<div class="wrapper">
+  <div class="formCreate">
+    <h1>Edit Post</h1>
+
+    
+        <form action="/editPost/<%= post.id %>" method="POST" enctype="multipart/form-data">
+        <input type="text" name="title" value="<%= post.title %>" />
+        <input type="text" name="description" value="<%= post.description %>" />
+
+        <textarea name="content"><%= post.content %></textarea>
+
+        <% if (post.image) { %>
+            <p>Current Image:</p>
+            <img src="/image/<%= post.image %>" width="200">
+        <% } %>
+
+        <p>Upload New Image (optional):</p>
+        <input type="file" name="image" accept="image/*" />
+
+        <button type="submit" id="updateButton">Update</button>
+        </form>
+
+        <hr>
+
+    <a href="/delete/<%= post.id %>" id="deleteButton">Delete</a>
+  </div>
+</div>
+
+<%- include('partials/footer.ejs') %>

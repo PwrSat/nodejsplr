@@ -1,0 +1,166 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+b {
+  font-size: small;
+  opacity: 0.6;
+}
+
+/* Home css */
+
+.home {
+  /* background-color: aqua; */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  width: 40%;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 100px;
+  margin-bottom: 100px;
+}
+
+.list_post {
+  /* background-color: aquamarine; */
+}
+
+.list_post ul {
+  /* background-color: aquamarine; */
+  padding: 0;
+}
+
+.list_post ul li {
+  /* display: flex;
+  flex-direction: column; */
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  margin-bottom: 20px;
+}
+
+.list_post ul li img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.list_post ul li h3 {
+  margin-left: 10px;
+  margin-bottom: 0px;
+}
+
+.list_post ul li p {
+  margin-left: 10px;
+  margin-right: 5px;
+}
+
+/* create css */
+
+.formCreate {
+  width: 50%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.formCreate form input {
+  margin-bottom: 10px;
+  height: 50px;
+  font-size: large;
+}
+
+.formCreate form .inputt {
+  border-radius: 10px;
+  border: 1px solid;
+  padding-left: 10px;
+}
+
+.formCreate form h2 {
+  opacity: 0.5;
+}
+
+.formCreate form textarea {
+  margin-bottom: 20px;
+  height: 200px;
+  border-radius: 10px;
+  padding-top: 10px;
+  padding-left: 10px;
+}
+
+.formCreate form #buttonCreate {
+  width: 20%;
+  margin-left: auto;
+  border-radius: 20px;
+  border: 0px solid;
+  background-color: #228b22;
+  color: white;
+}
+
+/* edit css */
+
+.editPage {
+  width: 50%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.deletePage {
+  width: 50%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* detail css */
+
+.detailPage {
+  width: 60%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.content {
+}
+
+.content img {
+  width: 100%;
+  border: 0.5px solid;
+  border-radius: 5px;
+}
+
+/* editDetail css */
+
+#updateButton {
+  width: 20%;
+  height: 30px;
+  margin-left: auto;
+  border-radius: 20px;
+  border: 0px solid;
+  background-color: orange;
+  color: white;
+}
+
+#deleteButton {
+  background-color: red;
+  border: none;
+  color: white;
+  border-radius: 20px;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+}

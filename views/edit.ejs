@@ -1,0 +1,14 @@
+<%- include('partials/header.ejs') %>
+<div class="wrapper">
+  <div class="editPage">
+    <h1>List of post that you can edit</h1>
+     <ul>
+        <% posts.forEach(function(post){ %>
+        <li>
+            <a href="/editDetail/<%= post.id %>"><%= post.title %></a>
+        </li>
+        <% }) %>
+    </ul>
+  </div>
+</div>
+<%- include('partials/footer.ejs') %>

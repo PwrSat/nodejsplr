@@ -1,0 +1,11 @@
+<%- include('partials/header.ejs') %>
+<div class="wrapper">
+  <div class="detailPage">
+    <h2><%= post.title %> <b class="year">(<%= post.dateMonthYear %>)</b></h2>
+    <div class="content">
+      <img src="/image/<%= post.image %>" alt="makoto the goat" />
+      <p><%= post.content %></p>
+    </div>
+  </div>
+</div>
+<%- include('partials/footer.ejs') %>

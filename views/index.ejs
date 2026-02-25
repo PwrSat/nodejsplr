@@ -1,0 +1,26 @@
+<%- include('partials/header.ejs') %>
+<div class="home">
+  <div class="list_post">
+    <h1>List of Post</h1>
+    <ul>
+      <% if(posts) {%>
+      <% posts.forEach(function(post) { %>
+      <li class="post">
+        <a href="/detail/<%= post.id %>">
+          <img src="/image/<%= post.image %>" alt="image" />
+        </a>
+        <h3><%= post.title %> <b class="year"><%= post.dateMonthYear %></b></h3>
+        <p class="description">
+          <%= post.description %>
+        </p>
+      </li>
+      <% }) %>
+      <% }else{ %>
+        <li>
+          <h3>No Post</h3>
+        </li>
+        <% } %>
+    </ul>
+  </div>
+</div>
+<%- include('partials/footer.ejs') %>
